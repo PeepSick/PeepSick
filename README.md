@@ -38,7 +38,7 @@ A growing collection of products and technologies, each designed to solve a diff
 
 | Project | Description | Status |
 | :--- | :--- | :--- |
-| 🛠️ **[USB+ — Universal Systems Bridge](https://usbplus.peepsicklabs.com)** | Open-source infrastructure for portable AI skills, trust, repository scanning and agent interoperability. 529 skills, 16 runtime targets, CLI, SDK and MCP server. | 🟢 Live · v1.3.1 |
+| 🛠️ **[USB+ — Universal Systems Bridge](https://usbplus.peepsicklabs.com)** | Security, trust and interoperability infrastructure for AI agents. Repository scanner, verified marketplace, plugin lifecycle, Agent Mesh, GUARDIAN adapter, 529 skills, 16 runtime targets, 6 agent integrations and 12 MCP tools. | 🟢 Live · v1.3.1 |
 | 🧩 **[ContextAnything](https://contextanything.com)** | Local-first project memory, checkpoints, handoffs and session resumption across AI agents. | 🟢 Live |
 | 🔎 **[IzMercek](https://izmercek.com)** | AI Visibility Intelligence Platform. Helping businesses understand how their websites and brands appear across AI-powered search and answer experiences. | 🟢 Live |
 | 🧠 **LeoSIS Ecosystem** | An AI agent ecosystem built around the LeoSIS runtime, autonomous workflows, multi-agent orchestration, persistent context and integrations. | 🔵 Coming soon |
@@ -58,32 +58,26 @@ A growing collection of products and technologies, each designed to solve a diff
 
 ## III. USB+ — Universal Systems Bridge
 
-One bridge for AI capabilities, runtimes and trust.
+**Security, trust and interoperability infrastructure for AI agents.**
 
-USB+ started with a simple idea: AI skills and capabilities should be portable across runtimes, easy to discover and easier to verify.
-
-It has evolved into an open-source ecosystem combining capability discovery, installation and a dedicated trust layer.
+USB+ helps developers discover, inspect, verify and connect AI capabilities across agent runtimes. What began as a portable skill format has evolved into a broader infrastructure platform.
 
 **Core capabilities:**
 
-- CLI, TypeScript SDK and MCP server.
-- Read-only repository scanning.
-- Agent Mesh for agent communication and task coordination; experimental federation is disabled by default.
-- USB Context Bridge — optional ecosystem contract powered by ContextAnything, not a built-in runtime adapter or automatic handoff.
+- **Security Scanner** — Read-only repository scanning for exposed secrets and security findings, available through CLI, SDK, MCP and plugin surfaces.
+- **Trust Layer** — Static capability contract verification, consent-based MCP observation, SHA-256 integrity checks, version locking, drift detection and repair.
+- **Skills Ecosystem** — 529 portable skills across 16 runtime targets.
+- **Six Agent Integrations** — Claude Code, Cursor, VS Code, Codex, Gemini CLI and OpenCode. Binding does not grant execution or remediation authority.
+- **Verified Marketplace** — Signed artifacts, publisher delegation, offline verification, provenance and rollback protection.
+- **Plugin Lifecycle** — Validated installation, integrity verification and controlled removal.
+- **Agent Mesh & Command Center** — Local-first agent coordination, messages and acknowledgements, resource leases, task ownership, decisions and audit history.
+- **GUARDIAN Adapter** — Exports security findings as evidence; approval and remediation remain GUARDIAN's responsibility.
+- **USB Context Bridge** — Powered by the independent ContextAnything product, providing a documented optional contract for project memory and model-independent context handoff.
+- **Developer Interfaces** — CLI, TypeScript SDK, 12 MCP tools and SARIF support for GitHub Code Scanning.
 
-**The Trust Layer:**
+**Current release:** v1.3.1 · **License:** MIT
 
-- `secscan` — Static skill contract verification with file and line-level evidence.
-- `mcprobe` — Consent-based runtime observation of MCP servers.
-- `verify` — SHA-256 integrity checks for installed skills.
-- `lock` — Reproducible, version-pinned installations.
-- `diff` — Capability and permission change inspection.
-- `repair` — Restore verified installed files.
-- GitHub Code Scanning support through SARIF output.
-
-**Current release:** v1.3.1
-
-**License:** MIT
+**Integration boundaries:** Multi-machine federation remains experimental and disabled by default. ContextAnything is independently usable; no USB+ runtime adapter or automatic Agent Mesh context handoff is shipped yet.
 
 [Explore USB+](https://usbplus.peepsicklabs.com) · [GitHub Repository](https://github.com/PeepSick/usbplus) · [npm CLI](https://www.npmjs.com/package/@peepsick/usb-cli) · [npm SDK](https://www.npmjs.com/package/@peepsick/usb-sdk)
 
