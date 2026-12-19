@@ -44,7 +44,7 @@ A growing collection of products and technologies, each designed to solve a diff
 | 🧠 **LeoSIS Ecosystem** | An AI agent ecosystem built around the LeoSIS runtime, autonomous workflows, multi-agent orchestration, persistent context and integrations. | 🔵 Coming soon |
 | 🎙️ **[ModelForce](https://github.com/PeepSick/ModelForce)** | Self-hosted voice infrastructure with a unified interface for multiple TTS providers, including Piper, Kokoro and XTTS. | 🛠️ Active development |
 | 📬 **Keep E Box** | An agent-native, provider-agnostic mail workspace connecting major mail providers through a unified model, agent layer, policy engine and SDK. | 🧪 Internal development |
-| 🏭 **FinishOps** | Release operations console for repository auditing, release readiness, Definition of Done, technical debt and release workflows. | 🧪 Internal development |
+| 🏭 **[FinishOps](https://finishops.app)** | Open-source release operations console for repository auditing, security checks, release readiness and Definition of Done verification. | 🟢 Live · v1.1.0 |
 
 <div align="center">
 
@@ -95,7 +95,17 @@ It powers the optional USB Context Bridge concept while retaining its independen
 
 ---
 
-## V. LeoSIS — Agent Ecosystem
+## V. FinishOps — Release Engineering
+
+FinishOps helps developers audit repositories, identify unfinished work, verify Definition of Done and prepare releases. The self-hosted core is open source under the MIT license.
+
+**Current release:** v1.1.0 · **License:** MIT
+
+[Explore FinishOps](https://finishops.app) · [GitHub Repository](https://github.com/PeepSick/FinishOps) · [Release v1.1.0](https://github.com/PeepSick/FinishOps/releases/tag/v1.1.0)
+
+---
+
+## VI. LeoSIS — Agent Ecosystem
 
 LeoSIS is part of the core Peepsick technology ecosystem.
 
@@ -117,7 +127,7 @@ Its development includes:
 
 ---
 
-## VI. How We Work
+## VII. How We Work
 
 - **Build in public.** We share useful tools, experiments and selected parts of our development process.
 - **Honest engineering.** Released products, active development and upcoming projects are clearly distinguished.
@@ -127,7 +137,7 @@ Its development includes:
 
 ---
 
-## VII. Technology
+## VIII. Technology
 
 <div align="center">
 
@@ -145,7 +155,7 @@ Its development includes:
 
 ---
 
-## VIII. GitHub Activity
+## IX. GitHub Activity
 
 <div align="center">
 
@@ -155,7 +165,7 @@ Its development includes:
 
 ---
 
-## IX. Open Source & Collaboration
+## X. Open Source & Collaboration
 
 We enjoy working with people who build things, challenge assumptions and contribute practical ideas.
 
@@ -178,6 +188,7 @@ Explore our repositories and build something with us.
 🌐 [peepsicklabs.com](https://peepsicklabs.com) ·
 🛠️ [USB+](https://usbplus.peepsicklabs.com) ·
 🧩 [ContextAnything](https://contextanything.com) ·
+🏭 [FinishOps](https://finishops.app) ·
 🔎 [IzMercek](https://izmercek.com) ·
 ✉️ [info@peepsicklabs.com](mailto:info@peepsicklabs.com)
 
