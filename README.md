@@ -38,7 +38,8 @@ A growing collection of products and technologies, each designed to solve a diff
 
 | Project | Description | Status |
 | :--- | :--- | :--- |
-| 🛠️ **[USB+ — Universal Systems Bridge](https://usb.peepsicklabs.com)** | An open-source bridge for discovering, installing and verifying AI skills across agent runtimes. Includes secscan, mcprobe, SHA-256 integrity verification, lock, diff and repair. 529 skills and 16 runtime targets. | 🟢 Live · v1.2.0 |
+| 🛠️ **[USB+ — Universal Systems Bridge](https://usbplus.peepsicklabs.com)** | Open-source infrastructure for portable AI skills, trust, repository scanning and agent interoperability. 529 skills, 16 runtime targets, CLI, SDK and MCP server. | 🟢 Live · v1.3.1 |
+| 🧩 **[ContextAnything](https://contextanything.com)** | Local-first project memory, checkpoints, handoffs and session resumption across AI agents. | 🟢 Live |
 | 🔎 **[IzMercek](https://izmercek.com)** | AI Visibility Intelligence Platform. Helping businesses understand how their websites and brands appear across AI-powered search and answer experiences. | 🟢 Live |
 | 🧠 **LeoSIS Ecosystem** | An AI agent ecosystem built around the LeoSIS runtime, autonomous workflows, multi-agent orchestration, persistent context and integrations. | 🔵 Coming soon |
 | 🎙️ **[ModelForce](https://github.com/PeepSick/ModelForce)** | Self-hosted voice infrastructure with a unified interface for multiple TTS providers, including Piper, Kokoro and XTTS. | 🛠️ Active development |
@@ -51,7 +52,7 @@ A growing collection of products and technologies, each designed to solve a diff
 
 </div>
 
-> **USB+ connects capabilities. IzMercek measures AI visibility. LeoSIS powers intelligent agents. ModelForce gives AI a voice. Keep E Box connects agents to communication. FinishOps helps teams ship.**
+> **USB+ connects capabilities. ContextAnything preserves project context. IzMercek measures AI visibility. LeoSIS powers intelligent agents. ModelForce gives AI a voice. Keep E Box connects agents to communication. FinishOps helps teams ship.**
 
 ---
 
@@ -63,6 +64,13 @@ USB+ started with a simple idea: AI skills and capabilities should be portable a
 
 It has evolved into an open-source ecosystem combining capability discovery, installation and a dedicated trust layer.
 
+**Core capabilities:**
+
+- CLI, TypeScript SDK and MCP server.
+- Read-only repository scanning.
+- Agent Mesh for agent communication and task coordination; experimental federation is disabled by default.
+- USB Context Bridge — optional ecosystem contract powered by ContextAnything, not a built-in runtime adapter or automatic handoff.
+
 **The Trust Layer:**
 
 - `secscan` — Static skill contract verification with file and line-level evidence.
@@ -73,15 +81,27 @@ It has evolved into an open-source ecosystem combining capability discovery, ins
 - `repair` — Restore verified installed files.
 - GitHub Code Scanning support through SARIF output.
 
-**Current release:** v1.2.0
+**Current release:** v1.3.1
 
 **License:** MIT
 
-[Explore USB+](https://usb.peepsicklabs.com) · [GitHub Repository](https://github.com/PeepSick/usbplus) · [npm CLI](https://www.npmjs.com/package/@peepsick/usb-cli) · [npm SDK](https://www.npmjs.com/package/@peepsick/usb-sdk)
+[Explore USB+](https://usbplus.peepsicklabs.com) · [GitHub Repository](https://github.com/PeepSick/usbplus) · [npm CLI](https://www.npmjs.com/package/@peepsick/usb-cli) · [npm SDK](https://www.npmjs.com/package/@peepsick/usb-sdk)
 
 ---
 
-## IV. LeoSIS — Agent Ecosystem
+## IV. ContextAnything — Portable Project Memory
+
+ContextAnything is an independent, local-first tool for preserving project context across AI agents and sessions. It supports project-scoped memory, checkpoints, handoff and resume through CLI and MCP interfaces.
+
+It powers the optional USB Context Bridge concept while retaining its independent product identity.
+
+**Status:** 🟢 Live
+
+[Explore ContextAnything](https://contextanything.com) · [npm package](https://www.npmjs.com/package/@peepsick/context-anything)
+
+---
+
+## V. LeoSIS — Agent Ecosystem
 
 LeoSIS is part of the core Peepsick technology ecosystem.
 
@@ -103,7 +123,7 @@ Its development includes:
 
 ---
 
-## V. How We Work
+## VI. How We Work
 
 - **Build in public.** We share useful tools, experiments and selected parts of our development process.
 - **Honest engineering.** Released products, active development and upcoming projects are clearly distinguished.
@@ -113,7 +133,7 @@ Its development includes:
 
 ---
 
-## VI. Technology
+## VII. Technology
 
 <div align="center">
 
@@ -131,7 +151,7 @@ Its development includes:
 
 ---
 
-## VII. GitHub Activity
+## VIII. GitHub Activity
 
 <div align="center">
 
@@ -141,7 +161,7 @@ Its development includes:
 
 ---
 
-## VIII. Open Source & Collaboration
+## IX. Open Source & Collaboration
 
 We enjoy working with people who build things, challenge assumptions and contribute practical ideas.
 
@@ -162,7 +182,8 @@ Explore our repositories and build something with us.
 <br>
 
 🌐 [peepsicklabs.com](https://peepsicklabs.com) ·
-🛠️ [USB+](https://usb.peepsicklabs.com) ·
+🛠️ [USB+](https://usbplus.peepsicklabs.com) ·
+🧩 [ContextAnything](https://contextanything.com) ·
 🔎 [IzMercek](https://izmercek.com) ·
 ✉️ [info@peepsicklabs.com](mailto:info@peepsicklabs.com)
 
